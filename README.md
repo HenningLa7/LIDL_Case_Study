@@ -12,11 +12,7 @@ Im Mittelpunkt stehen folgende Fragestellungen:
 
 ## Datengrundlage
 
-Die Analyse basiert auf dem Datensatz **Candy Power Ranking** von FiveThirtyEight. 
-
-**Datenquelle:** [FiveThirtyEight – Candy Power Ranking](https://github.com/fivethirtyeight/data/tree/master/candy-power-ranking)
-
-**Variablenbeschreibung**
+Die Analyse basiert auf dem Datensatz **Candy Power Ranking** von FiveThirtyEight [FiveThirtyEight – Candy Power Ranking](https://github.com/fivethirtyeight/data/tree/master/candy-power-ranking).
 
 | **Header**       | **Description**                                              |
 | ---------------- | ------------------------------------------------------------ |
