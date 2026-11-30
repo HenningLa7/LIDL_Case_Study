@@ -2,17 +2,11 @@
 
 ## Zielsetzung
 
-Ziel der Case Study ist es, die Auswirkungen verschiedener Produkteigenschaften auf die Beliebtheit von Süßwaren zu untersuchen und daraus eine datenbasierte Empfehlung für die Entwicklung einer neuen Süßigkeit der Lidl-Eigenmarke abzuleiten.
-
-Im Mittelpunkt stehen folgende Fragestellungen:
-
-- Welche Produkteigenschaften hängen besonders stark mit der Beliebtheit zusammen?
-- Welche Kombinationen von Eigenschaften sind besonders vielversprechend?
-- Welche konkreten Eigenschaften sollte eine neue Süßigkeit aufweisen?
+Ziel der Case Study ist es, die Zusammenhänge zwischen verschiedenen Produkteigenschaften und der Beliebtheit von Süßwaren zu untersuchen. Dabei sollen besonders beliebte Eigenschaften und vielversprechende Merkmalskombinationen identifiziert werden, um daraus eine datenbasierte Empfehlung für die Entwicklung einer neuen Süßigkeit der Lidl-Eigenmarke abzuleiten.
 
 ## Datengrundlage
 
-Die Analyse basiert auf dem Datensatz **Candy Power Ranking** von FiveThirtyEight [FiveThirtyEight – Candy Power Ranking](https://github.com/fivethirtyeight/data/tree/master/candy-power-ranking).
+Die Analyse basiert auf dem Datensatz **Candy Power Ranking** von [FiveThirtyEight – Candy Power Ranking](https://github.com/fivethirtyeight/data/tree/master/candy-power-ranking).
 
 | **Header**       | **Description**                                              |
 | ---------------- | ------------------------------------------------------------ |
