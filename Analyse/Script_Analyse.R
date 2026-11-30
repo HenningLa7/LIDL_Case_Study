@@ -28,6 +28,7 @@ describe(df[2:13])                    # Werte erscheinen plausibel
 apply(df[2:10], 2, table)             # Werte der dichotomen Variablen plausibel 
 str(df)                               # Variablentypen sind korrekt zugewiesen
 
+
 # 3) Datenaufbereitung ---------------------------------------------------------
 
 # Bei Durchsicht der Daten sind zwei unplausible Süßigkeiten aufgetaucht:
@@ -232,16 +233,221 @@ summary(model_all)
 par(mfrow = c(2, 2))
 plot(model_all)
 
-
-# 5) Plots für Management
-
-
+# Multikollinearität
+car::vif(model_all) |> round(2)
 
 
+# 5) Plots für Management --------------------------------------------------
 
+# Koeffizienten und Konfidenzintervalle extrahieren
+coef_data <- data.frame(
+  Variable = names(coef(model_all)),
+  Estimate = coef(model_all),
+  Lower = confint(model_all)[, 1],
+  Upper = confint(model_all)[, 2],
+  P_value = summary(model_all)$coefficients[, 4]
+) %>%
+  filter(
+    !Variable %in% c("(Intercept)", "sugarpercent", "pricepercent")
+  ) %>%
+  mutate(
+    Significance = ifelse(
+      P_value < 0.05,
+      "Effekt signifikant",
+      "Effekt nicht signifikant"
+    ),
+    Variable = dplyr::recode(
+      Variable,
+      chocolate = "Schokolade",
+      fruity = "Fruchtgeschmack",
+      caramel = "Karamell",
+      peanutyalmondy = "Erdnuss / Mandel",
+      nougat = "Nougat",
+      crispedricewafer = "Knusperreis / Waffel",
+      hard = "Hartbonbon",
+      bar = "Riegelform",
+      pluribus = "Mehrere Stücke pro Packung",
+      sugarpercent = "Zuckerwert",
+      pricepercent = "Preiswert"
+    ),
+    Variable = reorder(Variable, Estimate)
+  )
 
+# Koeffizientenplot
+plot1 = ggplot(coef_data, aes(x = Estimate, y = Variable)) +
+  geom_vline(
+    xintercept = 0,
+    linetype = "dashed",
+    color = "grey60",
+    linewidth = 0.6
+  ) +
+  geom_segment(
+    aes(
+      x = Lower,
+      xend = Upper,
+      y = Variable,
+      yend = Variable,
+      color = Significance
+    ),
+    linewidth = 1.1
+  ) +
+  geom_point(
+    aes(color = Significance),
+    size = 3.5
+  ) +
+  scale_color_manual(
+    values = c(
+      "Effekt signifikant" = "#0050AA",
+      "Effekt nicht signifikant" = "#AAB7C4"
+    )
+  ) +
+  scale_x_continuous(
+    breaks = seq(-10, 25, by = 5),
+    expand = expansion(mult = c(0.08, 0.08))
+  ) +
+  labs(
+    title = "Schokolade als wichtigstes Produkt-Merkmal",
+    subtitle = "Vergleich Eigenschaft nicht vorhanden vs. vorhanden",
+    x = "Unterschied im Winpercent (Punkte)",
+    y = NULL,
+    color = NULL,
+    caption = paste(
+      "Vergleichbarer Zucker- und Preisanteil. Linien = 95%-KIs"
+    )
+  ) +
+  theme_minimal(base_size = 12) +
+  theme(
+    plot.title = element_text(
+      face = "bold",
+      size = 15,
+      color = "#1A1A1A"
+    ),
+    plot.subtitle = element_text(
+      size = 10,
+      color = "grey40"
+    ),
+    plot.caption = element_text(
+      size = 9,
+      color = "grey50",
+      hjust = 0
+    ),
+    axis.text.y = element_text(
+      color = "#333333",
+      size = 10.5
+    ),
+    axis.text.x = element_text(
+      color = "grey30"
+    ),
+    axis.title.x = element_text(
+      margin = margin(t = 12)
+    ),
+    legend.position = "bottom",
+    panel.grid.minor = element_blank(),
+    panel.grid.major.y = element_blank(),
+    plot.margin = margin(15, 20, 15, 15)
+  )
 
+# Produktgruppen definieren
+chocolate_groups <- df %>%
+  filter(chocolate == 1) %>%
+  mutate(
+    Product_Group = case_when(
+      caramel == 0 & peanutyalmondy == 0 &
+        nougat == 0 & crispedricewafer == 0 ~ "Nur Schokolade",
+      caramel == 1 & peanutyalmondy == 0 &
+        nougat == 0 & crispedricewafer == 0 ~ "Schokolade + Karamell",
+      caramel == 0 & peanutyalmondy == 1 &
+        nougat == 0 & crispedricewafer == 0 ~ "Schokolade + Erdnuss / Mandel",
+      caramel == 0 & peanutyalmondy == 0 &
+        nougat == 1 & crispedricewafer == 0 ~ "Schokolade + Nougat",
+      caramel == 0 & peanutyalmondy == 0 &
+        nougat == 0 & crispedricewafer == 1 ~ "Schokolade + Knusperreis",
+      TRUE ~ NA_character_
+    )
+  ) %>%
+  filter(!is.na(Product_Group))
 
+# Mittelwerte und Anzahl berechnen
+group_summary <- chocolate_groups %>%
+  group_by(Product_Group) %>%
+  summarise(
+    Mean_Winpercent = mean(winpercent),
+    N = n(),
+    .groups = "drop"
+  ) %>%
+  mutate(
+    Product_Group = factor(
+      Product_Group,
+      levels = c(
+        "Schokolade + Knusperreis",
+        "Schokolade + Nougat",
+        "Schokolade + Erdnuss / Mandel",
+        "Schokolade + Karamell",
+        "Nur Schokolade"
+      )
+    )
+  )
 
+# Horizontales Balkendiagramm
+plot2 = ggplot(
+  group_summary,
+  aes(x = Mean_Winpercent, y = Product_Group)
+) +
+  geom_col(
+    fill = "#0050AA",
+    width = 0.65,
+    orientation = "y"
+  ) +
+  geom_text(
+    aes(
+      label = paste0(
+        round(Mean_Winpercent, 1),
+        " (n = ",
+        N,
+        ")"
+      )
+    ),
+    hjust = -0.15,
+    size = 3.5,
+    fontface = "bold"
+  ) +
+  scale_x_continuous(
+    limits = c(0, 100),
+    breaks = seq(0, 100, by = 20),
+    expand = expansion(mult = c(0, 0.02))
+  ) +
+  labs(
+    x = "Durchschnittlicher Winpercent",
+    y = NULL
+  ) +
+  theme_minimal(base_size = 12) +
+  theme(
+    axis.text.x = element_text(color = "grey30"),
+    axis.text.y = element_text(color = "#333333"),
+    panel.grid.major.y = element_blank(),
+    panel.grid.minor = element_blank()
+  )
+
+# Plots speichern
+
+ggsave(
+  filename = "Figures/Plot_Regression.svg",
+  plot = plot1,
+  device = "svg",
+  width = 17,
+  height = 12,
+  units = "cm",
+  bg = "white"
+)
+
+ggsave(
+  filename = "Figures/Plot_Kombis.svg",
+  plot = plot2,
+  device = "svg",
+  width = 17,
+  height = 5,
+  units = "cm",
+  bg = "white"
+)
 
 
