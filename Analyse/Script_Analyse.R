@@ -28,12 +28,10 @@ describe(df[2:13])                    # Werte erscheinen plausibel
 apply(df[2:10], 2, table)             # Werte der dichotomen Variablen plausibel 
 str(df)                               # Variablentypen sind korrekt zugewiesen
 
-
-# 3) Datenaufbereitung ---------------------------------------------------------
-
 # Bei Durchsicht der Daten sind zwei unplausible Süßigkeiten aufgetaucht:
 df = df |>
   filter(competitorname != "One dime", competitorname != "One quarter")
+
 
 # 3) Deskriptive Betrachtung  --------------------------------------------------
 
@@ -214,7 +212,6 @@ par(mfrow = c(2, 2))
 plot(model_interactions)
 
 # Vergleich mit Basismodell
-AIC(model_main, model_interactions)
 anova(model_1, model_interactions)  # Interaktionsmodell nicht sign. besser
 
 
@@ -237,7 +234,7 @@ plot(model_all)
 car::vif(model_all) |> round(2)
 
 
-# 5) Plots für Management --------------------------------------------------
+# 5) Plots für Management ------------------------------------------------------
 
 # Koeffizienten und Konfidenzintervalle extrahieren
 coef_data <- data.frame(
