@@ -303,8 +303,6 @@ plot1 = ggplot(coef_data, aes(x = Estimate, y = Variable)) +
     expand = expansion(mult = c(0.08, 0.08))
   ) +
   labs(
-    title = "Schokolade als wichtigstes Produkt-Merkmal",
-    subtitle = "Vergleich Eigenschaft nicht vorhanden vs. vorhanden",
     x = "Unterschied im Winpercent (Punkte)",
     y = NULL,
     color = NULL,
@@ -314,15 +312,6 @@ plot1 = ggplot(coef_data, aes(x = Estimate, y = Variable)) +
   ) +
   theme_minimal(base_size = 12) +
   theme(
-    plot.title = element_text(
-      face = "bold",
-      size = 15,
-      color = "#1A1A1A"
-    ),
-    plot.subtitle = element_text(
-      size = 10,
-      color = "grey40"
-    ),
     plot.caption = element_text(
       size = 9,
       color = "grey50",
@@ -330,12 +319,14 @@ plot1 = ggplot(coef_data, aes(x = Estimate, y = Variable)) +
     ),
     axis.text.y = element_text(
       color = "#333333",
-      size = 10.5
+      size = 9
     ),
     axis.text.x = element_text(
-      color = "grey30"
+      color = "grey30",
+      size = 9
     ),
     axis.title.x = element_text(
+      size = 10,
       margin = margin(t = 12)
     ),
     legend.position = "bottom",
@@ -419,8 +410,18 @@ plot2 = ggplot(
   ) +
   theme_minimal(base_size = 12) +
   theme(
-    axis.text.x = element_text(color = "grey30"),
-    axis.text.y = element_text(color = "#333333"),
+    axis.text.x = element_text(
+      color = "grey30",
+      size = 9
+    ),
+    axis.text.y = element_text(
+      color = "#333333",
+      size = 9
+    ),
+    axis.title.x = element_text(
+      size = 10,
+      margin = margin(t = 12)
+    ),
     panel.grid.major.y = element_blank(),
     panel.grid.minor = element_blank()
   )

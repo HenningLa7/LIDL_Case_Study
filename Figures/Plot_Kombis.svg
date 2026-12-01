@@ -29,41 +29,41 @@
 <rect x='0.00' y='0.00' width='481.89' height='141.73' style='stroke-width: 1.16; stroke: none; fill: #FFFFFF;' />
 </g>
 <defs>
-  <clipPath id='cpMTQ3LjAxfDQ3NS45MXw1Ljk4fDEwNy4zOA=='>
-    <rect x='147.01' y='5.98' width='328.90' height='101.41' />
+  <clipPath id='cpMTM4LjYxfDQ3NS45MXw1Ljk4fDEwMC44Mg=='>
+    <rect x='138.61' y='5.98' width='337.30' height='94.85' />
   </clipPath>
 </defs>
-<g clip-path='url(#cpMTQ3LjAxfDQ3NS45MXw1Ljk4fDEwNy4zOA==)'>
-<polyline points='147.01,107.38 147.01,5.98 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='211.50,107.38 211.50,5.98 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='275.99,107.38 275.99,5.98 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='340.48,107.38 340.48,5.98 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='404.97,107.38 404.97,5.98 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
-<polyline points='469.46,107.38 469.46,5.98 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
-<rect x='147.01' y='11.34' width='161.97' height='12.68' style='stroke-width: 1.16; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #0050AA;' />
-<rect x='147.01' y='50.34' width='225.33' height='12.68' style='stroke-width: 1.16; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #0050AA;' />
-<rect x='147.01' y='30.84' width='198.99' height='12.68' style='stroke-width: 1.16; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #0050AA;' />
-<rect x='147.01' y='89.35' width='205.60' height='12.68' style='stroke-width: 1.16; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #0050AA;' />
-<rect x='147.01' y='69.84' width='171.83' height='12.68' style='stroke-width: 1.16; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #0050AA;' />
-<text x='317.57' y='21.24' style='font-size: 9.96px; font-weight: bold; font-family: "Arial";' textLength='57.23px' lengthAdjust='spacingAndGlyphs'>50.2 (n = 12)</text>
-<text x='380.10' y='60.25' style='font-size: 9.96px; font-weight: bold; font-family: "Arial";' textLength='51.70px' lengthAdjust='spacingAndGlyphs'>69.9 (n = 9)</text>
-<text x='353.76' y='40.74' style='font-size: 9.96px; font-weight: bold; font-family: "Arial";' textLength='51.70px' lengthAdjust='spacingAndGlyphs'>61.7 (n = 3)</text>
-<text x='360.37' y='99.25' style='font-size: 9.96px; font-weight: bold; font-family: "Arial";' textLength='51.70px' lengthAdjust='spacingAndGlyphs'>63.8 (n = 4)</text>
-<text x='326.60' y='79.75' style='font-size: 9.96px; font-weight: bold; font-family: "Arial";' textLength='51.70px' lengthAdjust='spacingAndGlyphs'>53.3 (n = 2)</text>
+<g clip-path='url(#cpMTM4LjYxfDQ3NS45MXw1Ljk4fDEwMC44Mg==)'>
+<polyline points='138.61,100.82 138.61,5.98 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='204.75,100.82 204.75,5.98 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='270.88,100.82 270.88,5.98 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='337.02,100.82 337.02,5.98 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='403.16,100.82 403.16,5.98 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<polyline points='469.30,100.82 469.30,5.98 ' style='stroke-width: 1.16; stroke: #EBEBEB; stroke-linecap: butt;' />
+<rect x='138.61' y='10.99' width='166.11' height='11.86' style='stroke-width: 1.16; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #0050AA;' />
+<rect x='138.61' y='47.47' width='231.09' height='11.86' style='stroke-width: 1.16; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #0050AA;' />
+<rect x='138.61' y='29.23' width='204.07' height='11.86' style='stroke-width: 1.16; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #0050AA;' />
+<rect x='138.61' y='83.95' width='210.86' height='11.86' style='stroke-width: 1.16; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #0050AA;' />
+<rect x='138.61' y='65.71' width='176.22' height='11.86' style='stroke-width: 1.16; stroke: none; stroke-linecap: butt; stroke-linejoin: miter; fill: #0050AA;' />
+<text x='313.30' y='20.49' style='font-size: 9.96px; font-weight: bold; font-family: "Arial";' textLength='57.23px' lengthAdjust='spacingAndGlyphs'>50.2 (n = 12)</text>
+<text x='377.45' y='56.96' style='font-size: 9.96px; font-weight: bold; font-family: "Arial";' textLength='51.70px' lengthAdjust='spacingAndGlyphs'>69.9 (n = 9)</text>
+<text x='350.44' y='38.72' style='font-size: 9.96px; font-weight: bold; font-family: "Arial";' textLength='51.70px' lengthAdjust='spacingAndGlyphs'>61.7 (n = 3)</text>
+<text x='357.22' y='93.44' style='font-size: 9.96px; font-weight: bold; font-family: "Arial";' textLength='51.70px' lengthAdjust='spacingAndGlyphs'>63.8 (n = 4)</text>
+<text x='322.58' y='75.20' style='font-size: 9.96px; font-weight: bold; font-family: "Arial";' textLength='51.70px' lengthAdjust='spacingAndGlyphs'>53.3 (n = 2)</text>
 </g>
 <g clip-path='url(#cpMC4wMHw0ODEuODl8MC4wMHwxNDEuNzM=)'>
-<text x='141.63' y='99.12' text-anchor='end' style='font-size: 9.60px;fill: #333333; font-family: "Arial";' textLength='112.19px' lengthAdjust='spacingAndGlyphs'>Schokolade + Knusperreis</text>
-<text x='141.63' y='79.62' text-anchor='end' style='font-size: 9.60px;fill: #333333; font-family: "Arial";' textLength='91.95px' lengthAdjust='spacingAndGlyphs'>Schokolade + Nougat</text>
-<text x='141.63' y='60.12' text-anchor='end' style='font-size: 9.60px;fill: #333333; font-family: "Arial";' textLength='135.66px' lengthAdjust='spacingAndGlyphs'>Schokolade + Erdnuss / Mandel</text>
-<text x='141.63' y='40.61' text-anchor='end' style='font-size: 9.60px;fill: #333333; font-family: "Arial";' textLength='98.86px' lengthAdjust='spacingAndGlyphs'>Schokolade + Karamell</text>
-<text x='141.63' y='21.11' text-anchor='end' style='font-size: 9.60px;fill: #333333; font-family: "Arial";' textLength='68.20px' lengthAdjust='spacingAndGlyphs'>Nur Schokolade</text>
-<text x='147.01' y='119.63' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='5.33px' lengthAdjust='spacingAndGlyphs'>0</text>
-<text x='211.50' y='119.63' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='10.66px' lengthAdjust='spacingAndGlyphs'>20</text>
-<text x='275.99' y='119.63' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='10.66px' lengthAdjust='spacingAndGlyphs'>40</text>
-<text x='340.48' y='119.63' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='10.66px' lengthAdjust='spacingAndGlyphs'>60</text>
-<text x='404.97' y='119.63' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='10.66px' lengthAdjust='spacingAndGlyphs'>80</text>
-<text x='469.46' y='119.63' text-anchor='middle' style='font-size: 9.60px;fill: #4D4D4D; font-family: "Arial";' textLength='15.98px' lengthAdjust='spacingAndGlyphs'>100</text>
-<text x='311.46' y='133.23' text-anchor='middle' style='font-size: 12.00px; font-family: "Arial";' textLength='159.39px' lengthAdjust='spacingAndGlyphs'>Durchschnittlicher Winpercent</text>
+<text x='133.23' y='93.10' text-anchor='end' style='font-size: 9.00px;fill: #333333; font-family: "Arial";' textLength='105.25px' lengthAdjust='spacingAndGlyphs'>Schokolade + Knusperreis</text>
+<text x='133.23' y='74.86' text-anchor='end' style='font-size: 9.00px;fill: #333333; font-family: "Arial";' textLength='86.25px' lengthAdjust='spacingAndGlyphs'>Schokolade + Nougat</text>
+<text x='133.23' y='56.62' text-anchor='end' style='font-size: 9.00px;fill: #333333; font-family: "Arial";' textLength='127.25px' lengthAdjust='spacingAndGlyphs'>Schokolade + Erdnuss / Mandel</text>
+<text x='133.23' y='38.38' text-anchor='end' style='font-size: 9.00px;fill: #333333; font-family: "Arial";' textLength='92.75px' lengthAdjust='spacingAndGlyphs'>Schokolade + Karamell</text>
+<text x='133.23' y='20.14' text-anchor='end' style='font-size: 9.00px;fill: #333333; font-family: "Arial";' textLength='64.00px' lengthAdjust='spacingAndGlyphs'>Nur Schokolade</text>
+<text x='138.61' y='112.65' text-anchor='middle' style='font-size: 9.00px;fill: #4D4D4D; font-family: "Arial";' textLength='5.00px' lengthAdjust='spacingAndGlyphs'>0</text>
+<text x='204.75' y='112.65' text-anchor='middle' style='font-size: 9.00px;fill: #4D4D4D; font-family: "Arial";' textLength='10.00px' lengthAdjust='spacingAndGlyphs'>20</text>
+<text x='270.88' y='112.65' text-anchor='middle' style='font-size: 9.00px;fill: #4D4D4D; font-family: "Arial";' textLength='10.00px' lengthAdjust='spacingAndGlyphs'>40</text>
+<text x='337.02' y='112.65' text-anchor='middle' style='font-size: 9.00px;fill: #4D4D4D; font-family: "Arial";' textLength='10.00px' lengthAdjust='spacingAndGlyphs'>60</text>
+<text x='403.16' y='112.65' text-anchor='middle' style='font-size: 9.00px;fill: #4D4D4D; font-family: "Arial";' textLength='10.00px' lengthAdjust='spacingAndGlyphs'>80</text>
+<text x='469.30' y='112.65' text-anchor='middle' style='font-size: 9.00px;fill: #4D4D4D; font-family: "Arial";' textLength='15.00px' lengthAdjust='spacingAndGlyphs'>100</text>
+<text x='307.26' y='133.65' text-anchor='middle' style='font-size: 10.00px; font-family: "Arial";' textLength='132.83px' lengthAdjust='spacingAndGlyphs'>Durchschnittlicher Winpercent</text>
 </g>
 </g>
 </svg>
